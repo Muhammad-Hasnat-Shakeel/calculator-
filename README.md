@@ -118,6 +118,7 @@ Muhammad Hasnat Shakeel
 Frontend Developer
 
 GitHub   → https://github.com/Muhammad-Hasnat-Shakeel
+<br/>
 LinkedIn → www.linkedin.com/in/muhammad-hasnat-shakeel
 
 ---
