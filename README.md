@@ -41,16 +41,12 @@ real front-end engineering thinking.
 - CSS3 — Custom Properties, CSS Grid, Glassmorphism, Keyframe Animations
 - JavaScript — Vanilla ES6+, Custom Expression Parser
 
----
-
-## Project Structure
-
+```
 calculator/
 ├── index.html       →  App structure and button layout
 ├── style.css        →  All styling, animations, and responsive rules
 └── script.js        →  Calculator logic, expression parser, keyboard support
-
----
+```
 
 ## Getting Started
 
