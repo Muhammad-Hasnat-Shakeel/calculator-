@@ -46,9 +46,9 @@ real front-end engineering thinking.
 ## Project Structure
 
 calculator/
-├── index.html       → App structure and button layout
-├── style.css        → All styling, animations, and responsive rules
-└── script.js        → Calculator logic, expression parser, keyboard support
+├── index.html       →  App structure and button layout
+├── style.css        →  All styling, animations, and responsive rules
+└── script.js        →  Calculator logic, expression parser, keyboard support
 
 ---
 
